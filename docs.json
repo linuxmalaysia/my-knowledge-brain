@@ -34,6 +34,7 @@
             "group": "How-To",
             "pages": [
               "how-to/howto-produce-technical-handbook-blueprint",
+              "how-to/wsl2-podman-quadlet-and-field-invariants",
               "how-to/audit-and-apply-frontmatter",
               "how-to/generate-sitemaps-seo",
               "how-to/google-search-console",
@@ -118,6 +119,7 @@
               "reference/cli-quick-reference",
               "reference/council-persona-harisfazillah-jamel",
               "reference/apply_okf_frontmatter",
+              "reference/attested-computation-budget-cap-example",
               "reference/bench_brain",
               "reference/dsom_token_auditor",
               "reference/generate_sitemaps",
